@@ -1,0 +1,12 @@
+streamlit>=1.40.0
+llama-index-core>=0.12.0
+llama-index-llms-ollama>=0.5.0
+llama-index-embeddings-ollama>=0.5.0
+llama-index-vector-stores-chroma>=0.4.0
+chromadb>=0.5.20
+pymupdf>=1.24.0
+pymupdf4llm>=0.0.17
+sqlalchemy>=2.0.36
+psycopg[binary]>=3.2.3
+pandas>=2.2.3
+requests>=2.32.3
